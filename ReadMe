@@ -1,0 +1,71 @@
+
+1.2 clone GitHub Repository
+
+git clone https://github.com/shivadasari88/VKYC-APP.git
+
+cd VKYC-APP
+
+
+1.3 Setup MySQL Database
+
+CREATE DATABASE video_kyc;
+
+USE video_kyc
+
+CREATE TABLE users (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(100),
+  email VARCHAR(150) UNIQUE,
+  password VARCHAR(255),
+  role ENUM('admin','agent','customer'),
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+
+1.4
+
+cd backend
+npm install express mysql2 sequelize jsonwebtoken bcryptjs cors dotenv
+
+1.5
+
+cd ../frontend
+
+npm install
+npm install react-router-dom axios
+npm install -D tailwindcss postcss autoprefixer
+npx tailwindcss init -p
+
+
+1.6
+
+backend - .env file
+
+DB_NAME=video_kyc
+DB_USER=root
+DB_PASS=your_mysql_password
+DB_HOST=localhost
+JWT_SECRET=secret123
+
+replace your_mysql_password
+
+
+1.6
+TO start the backend
+
+node server.js
+
+it should show 
+DB Connected
+Server running on 5000
+
+
+1.7 
+TO start frontend
+
+npm run dev
+
+
+
+
+
