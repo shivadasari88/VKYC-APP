@@ -1,3 +1,10 @@
+✔ Full project folder setup
+✔ MySQL DB ready
+✔ Node.js backend with JWT authentication
+✔ React frontend with login + signup
+✔ Role-based navigation (admin/agent/customer)
+
+___setup inyour local machine___
 
 1.2 clone GitHub Repository
 
@@ -64,8 +71,5 @@ Server running on 5000
 TO start frontend
 
 npm run dev
-
-
-
 
 
